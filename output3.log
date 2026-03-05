@@ -1,0 +1,12 @@
+Getting WBI keys...
+Got keys: 7cd084941338484aae1ad9425b84077c, 4932caff0ff746eab6f01bf08b70ac45
+Requesting https://api.bilibili.com/x/v2/reply/wbi/main with params {'mode': 3, 'oid': 116169990342271, 'pagination_str': '{"offset":""}', 'ps': 20, 'type': 1, 'wts': 1772691618, 'w_rid': '9298fd3adcd864fe0b44cb7ad210376c'}
+Requesting next page with params {'mode': 3, 'oid': 116169990342271, 'pagination_str': '{"offset":"CAEiAggC"}', 'ps': 20, 'type': 1, 'wts': 1772691618, 'w_rid': '7a2d4ec90a3694d1342b5ffef0b8db47'}
+Code: 0
+Cursor info: {'is_begin': True, 'prev': 0, 'next': 2, 'is_end': False, 'pagination_reply': {'next_offset': 'CAEiAggC'}, 'session_id': '', 'mode': 3, 'mode_text': '', 'all_count': 36095, 'support_mode': [2, 3], 'name': '热门评论'}
+Replies count: 20
+First reply: time will tell，………这个time不会是up吧[笑哭][笑哭]
+
+Trying next page with offset: CAEiAggC
+Page 2 replies count: 20
+Page 2 First reply: 2个小时过去了，没被下架这意思很明确了吧，存在即合理！
