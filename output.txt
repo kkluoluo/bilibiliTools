@@ -1,4 +1,0 @@
-Data keys: dict_keys(['page', 'config', 'replies', 'upper', 'top', 'vote', 'blacklist', 'assist', 'mode', 'support_mode', 'control', 'folder'])
-replies count: 3
-Top exists
-Page info: {'num': 1, 'size': 20, 'count': 36064, 'acount': 36064}
